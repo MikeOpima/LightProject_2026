@@ -184,11 +184,6 @@ way.
   [the Romans Road](https://www.gotquestions.org/Romans-road-salvation.html),
   [the sinner's prayer](https://www.gotquestions.org/sinners-prayer.html),
   [the plan of salvation](https://www.gotquestions.org/plan-of-salvation.html)
-- The Navigators — [The Bridge to Life](https://www.navigators.org/resource/the-bridge-to-life/)
-- Compelling Truth — [the four spiritual laws](https://www.compellingtruth.org/four-spiritual-laws.html)
-  (originally Bill Bright, Cru, 1952)
-- [3 Circles: Life Conversation Guide](https://multiplyingdisciples.us/the-three-circles-gospel-presentation-step-by-step/)
-- Child Evangelism Fellowship — [The Wordless Book](https://www.cefonline.com/articles/the-wordless-book-discover-its-rich-heritage/)
 - Gospel-page verse text: World English Bible via [bible-api.com](https://bible-api.com)
 - Questions About Faith content (categories, answers, verse selection) was
   composed for this site rather than drawn from a single source.
