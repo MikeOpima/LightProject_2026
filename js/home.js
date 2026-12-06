@@ -149,10 +149,6 @@
     var tag = document.activeElement && document.activeElement.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA") return;
     e.preventDefault();
-    input.focus();
+    if (window.openSearch) window.openSearch(); else input.focus();
   });
-
-  if (window.matchMedia && window.matchMedia("(min-width: 900px)").matches) {
-    input.focus();
-  }
 })();

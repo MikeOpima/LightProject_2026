@@ -28,7 +28,8 @@ then visit <http://localhost:8000>.
 
 ## Files
 
-    index.html          home page: cinematic painting hero, site-wide search, FAQ rail, start cards
+    index.html          home page: "gallery" layout — one monochrome painting centred on black,
+                        search overlay, numbered list of question rooms, gospel feature
     gospel.html          the six gospel frameworks (rail + panel + cross-reference table)
     questions/
       doubt.html          )
@@ -37,8 +38,10 @@ then visit <http://localhost:8000>.
       judgment.html        )
       religions.html       )
       living.html         )
-    css/style.css        design tokens, layout, light and dark themes, all page types
-    js/theme.js           colour-theme toggle, shared by every page
+    css/style.css        design tokens, layout, light and dark themes, all page types;
+                         type is Cormorant Garamond / Newsreader / Jost
+    js/theme.js           Palette panel on every page: Dark, Light, Dark blue, Navy blue,
+                          Eye protection, plus a brightness slider (50–120%); saved per browser
     js/voiceover.js        "Listen" read-aloud control, shared by gospel.html + questions/*.html
     js/bible-api-config.js  YOUR API keys for the paid translations — edit this one
     js/verse-versions.js    the version dropdown + live verse fetching, shared by every page
@@ -47,7 +50,9 @@ then visit <http://localhost:8000>.
     js/faith-data.js        FAQ content: verse text, gists, the six categories
     js/faq-app.js            FAQ page: renders one category + the cross-page rail
     js/home.js               home page: site-wide search across data.js + faith-data.js
-    js/cinema.js             home page: full-screen painting slideshow + rotating headline in the hero
+    js/gallery.js            home page: painting slideshow (prev/next, swipe, arrow keys, pause),
+                             search overlay (/ to open, Esc to close), cursor dot
+    js/cinema.js             no longer used (the old full-bleed hero); safe to delete
 
 ## Editing the content
 

@@ -15,7 +15,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Jost:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
+<script>(function(){var r=document.documentElement,t="dark",b=100;try{var s=localStorage.getItem("gospel-theme");if(["dark","light","darkblue","navy","eye"].indexOf(s)>-1)t=s;b=parseInt(localStorage.getItem("page-brightness"),10)||100}catch(e){}r.setAttribute("data-theme",t);if(b!==100){r.style.setProperty("--bright",b/100);r.classList.add("is-dimmed")}})();</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -29,9 +30,12 @@
       <a href="gospel.html" aria-current="page">Six Ways to Tell It</a>
       <a href="index.html#questions">Questions About Faith</a>
     </nav>
-    <div class="version-picker">
-      <label for="version-select">Version</label>
-      <select id="version-select" aria-label="Bible translation"></select>
+    <div class="sitebar-tools">
+      <div class="version-picker">
+        <label for="version-select">Version</label>
+        <select id="version-select" aria-label="Bible translation"></select>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button"><span class="tt-label" id="tt-label">Palette</span></button>
     </div>
   </div>
 </div>
@@ -44,9 +48,6 @@
         <input type="search" id="search-input" class="search-input" placeholder="Search&hellip; ( / )" aria-label="Search verses and steps">
         <div class="search-results" id="search-results" hidden></div>
       </div>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">
-        <span class="tt-label" id="tt-label">Theme</span>
-      </button>
     </div>
     <p class="eyebrow">Six frameworks &middot; Twenty-six passages &middot; One message</p>
     <h1>Six ways to <em>tell it</em></h1>
