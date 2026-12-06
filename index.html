@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search the Scriptures</title>
+<meta name="description" content="Search six gospel presentation frameworks and twenty-nine common questions about the Christian faith — doctrine, doubt, suffering, salvation — with full verse text.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Search the Scriptures">
+<meta property="og:description" content="Search six gospel presentation frameworks and common questions about the Christian faith, with full verse text.">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23000'/><path d='M15 6h2v7h6v2h-6v11h-2V15H9v-2h6z' fill='%23fff'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<script>(function(){var r=document.documentElement,t="dark",b=100;try{var s=localStorage.getItem("gospel-theme");if(["dark","light","darkblue","navy","eye"].indexOf(s)>-1)t=s;b=parseInt(localStorage.getItem("page-brightness"),10)||100}catch(e){}r.setAttribute("data-theme",t);if(b!==100){r.style.setProperty("--bright",b/100);r.classList.add("is-dimmed")}})();</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gallery">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="g-bar">
+  <nav class="g-nav" aria-label="Site sections">
+    <a href="gospel.html">Gospel</a>
+    <a href="#questions">Questions</a>
+    <a class="g-mark" href="index.html" aria-label="Search the Scriptures, home" aria-current="page">
+      <svg viewBox="0 0 14 20" aria-hidden="true"><path d="M6.4 0h1.2v5.6H14v1.2H7.6V20H6.4V6.8H0V5.6h6.4z" fill="currentColor"/></svg>
+    </a>
+    <button type="button" class="g-nav-btn" data-open-search aria-haspopup="dialog" aria-controls="g-search">Search</button>
+    <span class="g-version">
+      <label class="sr-only" for="version-select">Bible translation</label>
+      <select id="version-select"></select>
+    </span>
+    <button type="button" class="g-nav-btn" id="theme-toggle"><span id="tt-label">Palette</span></button>
+  </nav>
+</header>
+
+<section class="stage" id="stage" aria-roledescription="carousel" aria-label="Five paintings and the verses behind them">
+  <div class="stage-art">
+    <figure class="stage-slide is-active" data-title="Light of the World">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg?width=1280" fetchpriority="high" alt="Honthorst's Adoration of the Shepherds: faces gathered around a glowing infant in a dark stable" decoding="async" style="object-position:44% 52%">
+      <figcaption hidden>There is no lamp in the stable. In Honthorst&rsquo;s painting the only light comes from the child, and every face turned toward him is lit by it. <em>Gerard van Honthorst, Adoration of the Shepherds, 1622.</em> &ldquo;I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.&rdquo; <span class="st-ref">John 8:12</span></figcaption>
+    </figure>
+    <figure class="stage-slide" data-title="Bread of Life">
+      <img data-src="https://commons.wikimedia.org/wiki/Special:FilePath/1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg?width=1280" alt="Caravaggio's Supper at Emmaus: Christ blessing bread at a table as two disciples recoil" decoding="async" style="object-position:44% 38%">
+      <figcaption hidden>Two disciples walk seven miles beside him without knowing who he is. Caravaggio paints the instant they do &mdash; at the table, as the bread is blessed. <em>Caravaggio, The Supper at Emmaus, 1601.</em> &ldquo;I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.&rdquo; <span class="st-ref">John 6:35</span></figcaption>
+    </figure>
+    <figure class="stage-slide" data-title="Calm in the Storm">
+      <img data-src="https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=1280" alt="Rembrandt's Storm on the Sea of Galilee: a small boat tilted on a towering wave" decoding="async" style="object-position:50% 40%">
+      <figcaption hidden>Rembrandt&rsquo;s only seascape. Half the boat fights the sail; the other half crowds, in shadow, around a man who was asleep. He wakes, and speaks to the wind. <em>Rembrandt, The Storm on the Sea of Galilee, 1633.</em> &ldquo;Peace! Be still!&rdquo; The wind ceased, and there was a great calm. <span class="st-ref">Mark 4:39</span></figcaption>
+    </figure>
+    <figure class="stage-slide" data-title="Word Made Flesh">
+      <img data-src="https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_The_Incredulity_of_Saint_Thomas.jpg?width=1280" alt="Caravaggio's Incredulity of Saint Thomas: Thomas touching the wound in Christ's side" decoding="async" style="object-position:40% 45%">
+      <figcaption hidden>Thomas said he would not believe until he had touched the wounds. Caravaggio lets him &mdash; and lets us watch from close enough to touch them too. <em>Caravaggio, The Incredulity of Saint Thomas, c.&nbsp;1601.</em> &ldquo;The Word became flesh, and lived among us. We saw his glory.&rdquo; <span class="st-ref">John 1:14</span></figcaption>
+    </figure>
+    <figure class="stage-slide" data-title="Arms of the Father">
+      <img data-src="https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=1280" alt="Rembrandt's Return of the Prodigal Son: a kneeling son in rags held by his father's hands" decoding="async" style="object-position:32% 40%">
+      <figcaption hidden>Painted near the end of Rembrandt&rsquo;s life: a son in rags, a father who would not wait for the speech he had rehearsed, and two hands on his back that do not match. <em>Rembrandt, The Return of the Prodigal Son, c.&nbsp;1668.</em> &ldquo;His father saw him, and was moved with compassion, and ran.&rdquo; <span class="st-ref">Luke 15:20</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="stage-text" id="stage-text">
+    <p class="st-the">The</p>
+    <p class="st-name" id="st-name">Light of the World</p>
+    <p class="st-caption" id="st-caption" aria-live="polite">There is no lamp in the stable. In Honthorst&rsquo;s painting the only light comes from the child, and every face turned toward him is lit by it. <em>Gerard van Honthorst, Adoration of the Shepherds, 1622.</em> &ldquo;I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.&rdquo; <span class="st-ref">John 8:12</span></p>
+  </div>
+
+  <button class="stage-arrow stage-prev" id="stage-prev" type="button" aria-label="Previous painting"><span>Prev</span></button>
+  <button class="stage-arrow stage-next" id="stage-next" type="button" aria-label="Next painting"><span>Next</span></button>
+
+  <div class="stage-foot">
+    <div class="stage-mark">
+      <h1>Search the Scriptures</h1>
+      <p>&ldquo;These are they which testify about me&rdquo; &mdash; John 5:39</p>
+    </div>
+    <div class="stage-count">
+      <span id="sc-cur">01</span>
+      <span class="sc-bar" id="sc-bar" aria-hidden="true"></span>
+      <span id="sc-tot">05</span>
+      <button class="stage-pause" id="stage-pause" type="button" aria-label="Pause slideshow" aria-pressed="false"></button>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+  <section class="g-section" id="questions" aria-labelledby="rooms-h">
+    <header class="g-head">
+      <p class="st-the">The</p>
+      <h2 class="g-h" id="rooms-h">Questions</h2>
+      <p class="g-lede">Six rooms, twenty-nine questions that believers and skeptics both ask &mdash; each answered plainly, with every verse printed in full.</p>
+    </header>
+    <ol class="rooms">
+      <li class="room"><a href="questions/doubt.html"><span class="room-n">i</span><span class="room-name">Doubt &amp; Certainty</span><span class="room-count">5 questions</span></a></li>
+      <li class="room"><a href="questions/suffering.html"><span class="room-n">ii</span><span class="room-name">Suffering &amp; Evil</span><span class="room-count">5 questions</span></a></li>
+      <li class="room"><a href="questions/bible.html"><span class="room-n">iii</span><span class="room-name">Is the Bible True?</span><span class="room-count">5 questions</span></a></li>
+      <li class="room"><a href="questions/judgment.html"><span class="room-n">iv</span><span class="room-name">Heaven, Hell &amp; Judgment</span><span class="room-count">5 questions</span></a></li>
+      <li class="room"><a href="questions/religions.html"><span class="room-n">v</span><span class="room-name">Other Religions</span><span class="room-count">4 questions</span></a></li>
+      <li class="room"><a href="questions/living.html"><span class="room-n">vi</span><span class="room-name">Living the Faith</span><span class="room-count">5 questions</span></a></li>
+    </ol>
+  </section>
+
+  <section class="g-feature" aria-labelledby="feature-h">
+    <div class="g-feature-art" aria-hidden="true">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=1100" alt="" loading="lazy" decoding="async">
+    </div>
+    <div class="g-feature-copy">
+      <p class="st-the">The</p>
+      <h2 class="g-h" id="feature-h">Gospel, six ways</h2>
+      <p class="g-lede">The message doesn&rsquo;t change, but the path through it does. Six frameworks people actually use to explain it &mdash; what to say at each step, which verse carries it, and how to draw the ones meant to be sketched on a napkin.</p>
+      <ul class="g-list">
+        <li>Romans Road</li><li>Four Spiritual Laws</li><li>Bridge to Life</li><li>3 Circles</li><li>Wordless Book</li><li>Plan of Salvation</li>
+      </ul>
+      <a class="g-link" href="gospel.html"><span>Enter</span><i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <section class="g-invite" aria-label="An invitation">
+    <blockquote>
+      <p>&ldquo;Come to me, all you who labor and are heavily burdened, and I will give you rest.&rdquo;</p>
+      <footer>Matthew 11:28</footer>
+    </blockquote>
+  </section>
+
+  <footer class="g-foot">
+    <nav class="g-foot-nav" aria-label="Footer">
+      <a href="gospel.html">Gospel</a>
+      <a href="#questions">Questions</a>
+      <button type="button" class="g-nav-btn" data-open-search aria-haspopup="dialog" aria-controls="g-search">Search</button>
+    </nav>
+    <p>Scripture quotations are from the World English Bible, which is in the public domain. Paintings via Wikimedia Commons, public domain.</p>
+  </footer>
+</main>
+
+<div class="g-search" id="g-search" role="dialog" aria-modal="true" aria-labelledby="g-search-h" hidden>
+  <button class="g-search-close" type="button" data-close-search>Close</button>
+  <div class="g-search-inner">
+    <p class="st-the" id="g-search-h">Search</p>
+    <form class="search-lg" role="search" id="home-search-form" onsubmit="return false">
+      <input type="search" id="home-search-input" class="search-lg-input" placeholder="a word, a question, a verse" autocomplete="off" aria-label="Search verses, frameworks and questions">
+      <div class="search-lg-results" id="home-search-results" hidden></div>
+    </form>
+    <p class="search-lg-hint">Try &ldquo;doubt&rdquo;, &ldquo;hell&rdquo; or &ldquo;John 3:16&rdquo; &middot; <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+
+<div class="g-dot" id="g-dot" aria-hidden="true"></div>
+
+<script src="js/theme.js"></script>
+<script src="js/bible-api-config.js"></script>
+<script src="js/verse-versions.js"></script>
+<script src="js/data.js"></script>
+<script src="js/faith-data.js"></script>
+<script src="js/home.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
